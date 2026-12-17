@@ -18,5 +18,25 @@
     "share",
     "hosting",
     "report"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "YourWebs",
+        "shortDescription": "Publish HTML to a public link",
+        "longDescription": "Publish a self-contained HTML file, such as a report, dashboard, slide deck, mockup or landing page, and get a public link anyone can open. When the page changes, update it and the link stays the same. You can also list, replace and delete your pages. Needs a free YourWebs account and API key, set as YOURWEBS_API_TOKEN. Published pages are public. Not for multi-file sites, password-protected pages or apps that need a server.",
+        "developerName": "sugarforever",
+        "category": "Productivity",
+        "websiteURL": "https://yourwebs.cc",
+        "defaultPrompt": [
+          "Publish report.html and give me the link.",
+          "Update the page I shared with this new version.",
+          "List my YourWebs pages."
+        ],
+        "brandColor": "#0A3CFF",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
 }

@@ -1,0 +1,21 @@
+{
+  "name": "yourwebs",
+  "version": "1.0.0",
+  "description": "Publish a self-contained HTML file and get a public link you can keep when the page changes.",
+  "author": {
+    "name": "sugarforever",
+    "url": "https://github.com/sugarforever"
+  },
+  "homepage": "https://yourwebs.cc",
+  "repository": "https://github.com/sugarforever/yourwebs-skill",
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "keywords": [
+    "yourwebs",
+    "html",
+    "publish",
+    "share",
+    "hosting",
+    "report"
+  ]
+}
