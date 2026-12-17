@@ -24,6 +24,13 @@ In Claude Code, you can install it as a plugin instead:
 /plugin install yourwebs --marketplace sugarforever/yourwebs-skill
 ```
 
+On Claude Code versions before 2.1.275, add the marketplace first, then install:
+
+```text
+/plugin marketplace add sugarforever/yourwebs-skill
+/plugin install yourwebs@yourwebs
+```
+
 The repository is also an [Agent Plugin](https://agent-plugins.org), with its
 manifest in `plugin.json`. The Claude Code manifests are in `.claude-plugin/`.
 

@@ -9,5 +9,13 @@
   "homepage": "https://yourwebs.cc",
   "repository": "https://github.com/sugarforever/yourwebs-skill",
   "license": "MIT",
-  "keywords": ["yourwebs", "html", "publish", "share", "hosting", "report"]
+  "icon": "./assets/logo.png",
+  "keywords": [
+    "yourwebs",
+    "html",
+    "publish",
+    "share",
+    "hosting",
+    "report"
+  ]
 }
