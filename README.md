@@ -1,3 +1,5 @@
+<img src="assets/logo.png" width="64" height="64" alt="YourWebs logo">
+
 # YourWebs skill
 
 Let your coding agent publish an HTML file and give you a public link.
@@ -14,8 +16,16 @@ npx skills add sugarforever/yourwebs-skill
 ```
 
 The [`skills` CLI](https://github.com/vercel-labs/skills) installs it in the agents you
-choose. The repository is also an [Agent Plugin](https://agent-plugins.org), with its
-manifest in `plugin.json`.
+choose.
+
+In Claude Code, you can install it as a plugin instead:
+
+```text
+/plugin install yourwebs --marketplace sugarforever/yourwebs-skill
+```
+
+The repository is also an [Agent Plugin](https://agent-plugins.org), with its
+manifest in `plugin.json`. The Claude Code manifests are in `.claude-plugin/`.
 
 ## Set up your API key
 
