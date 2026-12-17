@@ -1,9 +1,11 @@
-# yourwebs-skill
+# YourWebs skill
 
-An agent skill that teaches any coding agent (Claude Code, Codex, Cursor, and
-others) how to publish and manage HTML pages on [yourweb](https://yourwebs.cc) —
-upload a self-contained HTML file and get a public, full-screen URL like
-`https://my-page.yourwebs.app`.
+Let your coding agent publish an HTML file and give you a public link.
+
+Ask Claude Code, Codex, Cursor, or another agent to "share this report". The skill
+uploads the file to [YourWebs](https://yourwebs.cc) and returns a URL such as
+`https://my-report.yourwebs.app`. When the page changes, the agent updates it and the
+link stays the same. Hosting is free.
 
 ## Install
 
@@ -11,48 +13,36 @@ upload a self-contained HTML file and get a public, full-screen URL like
 npx skills add sugarforever/yourwebs-skill
 ```
 
-The [`skills` CLI](https://github.com/vercel-labs/skills) copies the skill into
-whichever agent(s) you choose, so it works the same across Claude Code, Codex,
-Cursor, and the rest.
+The [`skills` CLI](https://github.com/vercel-labs/skills) installs it in the agents you
+choose. The repository is also an [Agent Plugin](https://agent-plugins.org), with its
+manifest in `plugin.json`.
 
-## Get a token
+## Set up your API key
 
-The skill needs an API token to publish on your behalf:
-
-1. Sign in at <https://yourwebs.cc> and open the dashboard.
-2. Generate an API token (it looks like `ywb_...`).
-3. Export it so the agent can read it — never paste it into source or commits:
+1. [Create an account](https://yourwebs.cc/signup) and verify your email.
+2. Generate an API key in the [dashboard](https://yourwebs.cc/dashboard).
+3. Set it where your agent can read it. Do not commit it.
 
    ```bash
    export YOURWEBS_API_TOKEN="ywb_..."
    ```
 
-Then just ask your agent to "publish this page to yourweb" and it will do the rest.
+## Try it
 
-## What it can do
+- "Publish report.html and give me the link."
+- "Share this chart at the address `sales-chart`."
+- "Update the page I shared with this new version."
+- "List my YourWebs pages."
 
-- **Publish** a self-contained HTML file → returns a public URL.
-- **List** the pages you own.
-- **Fetch**, **update** (replace HTML), and **delete** a page.
+## Good to know
 
-See [`SKILL.md`](SKILL.md) for the workflow and [`reference/api.md`](reference/api.md)
-for the full REST API contract.
+- Each page is one self-contained HTML file up to 5 MB, with its CSS and JavaScript inside.
+- Published pages are public. Anyone with the link can open them without an account.
+- Some uploads are reviewed before they go live. The agent gives you a status link.
+- YourWebs does not host multi-file sites or password-protected pages.
 
----
+## More
 
-## For yourweb operators: embed this on your site
-
-Show users this snippet (e.g. on the dashboard) so they can wire up their agent in
-one step:
-
-```
-Let your AI agent publish here. Install the skill:
-
-    npx skills add sugarforever/yourwebs-skill
-
-Then create an API token in your dashboard and export it:
-
-    export YOURWEBS_API_TOKEN="ywb_..."
-
-Now ask your agent to "publish this HTML to yourweb".
-```
+- [Skill instructions](skills/yourwebs/SKILL.md) and [API reference](skills/yourwebs/reference/api.md)
+- [Guide to publishing HTML](https://yourwebs.cc/docs/publish-html)
+- [HTML report templates](https://yourwebs.cc/examples/html-report-templates)
