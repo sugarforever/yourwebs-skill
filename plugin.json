@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "yourwebs",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Publish a self-contained HTML file and get a public link you can keep when the page changes.",
   "author": {
     "name": "sugarforever",
@@ -32,9 +32,7 @@
           "Update the page I shared with this new version.",
           "List my YourWebs pages."
         ],
-        "brandColor": "#0A3CFF",
-        "composerIcon": "./assets/logo.png",
-        "logo": "./assets/logo.png"
+        "brandColor": "#0A3CFF"
       }
     }
   }
