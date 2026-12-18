@@ -1,8 +1,7 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "yourwebs",
-  "version": "1.0.0",
-  "displayName": "YourWebs",
+  "version": "1.0.1",
   "description": "Publish a self-contained HTML file and get a public link you can keep when the page changes.",
   "author": {
     "name": "sugarforever",
