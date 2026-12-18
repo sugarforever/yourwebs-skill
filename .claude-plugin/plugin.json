@@ -1,7 +1,7 @@
 {
   "name": "yourwebs",
   "displayName": "YourWebs",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Publish a self-contained HTML file and get a public link you can keep when the page changes.",
   "author": {
     "name": "sugarforever",
@@ -11,7 +11,7 @@
   "privacyPolicyUrl": "https://yourwebs.cc/privacy",
   "repository": "https://github.com/sugarforever/yourwebs-skill",
   "license": "MIT",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "yourwebs",
     "html",

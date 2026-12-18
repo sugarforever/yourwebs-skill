@@ -1,5 +1,3 @@
-<img src="assets/logo.png" width="64" height="64" alt="YourWebs logo">
-
 # YourWebs skill
 
 Let your coding agent publish an HTML file and give you a public link.
