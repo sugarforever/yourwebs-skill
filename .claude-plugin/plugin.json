@@ -1,8 +1,8 @@
 {
   "name": "yourwebs",
   "displayName": "YourWebs",
-  "version": "1.0.2",
-  "description": "Publish a self-contained HTML file and get a public link you can keep when the page changes.",
+  "version": "1.1.0",
+  "description": "Publish an HTML file or a small static site and get a public link you can keep when the page changes.",
   "author": {
     "name": "sugarforever",
     "url": "https://github.com/sugarforever"
@@ -18,6 +18,7 @@
     "publish",
     "share",
     "hosting",
+    "static-site",
     "report"
   ]
 }
