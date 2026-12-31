@@ -1,6 +1,6 @@
 {
   "name": "yourwebs",
-  "description": "YourWebs plugin for Claude Code: publish HTML files to public links.",
+  "description": "YourWebs plugin for Claude Code: publish HTML files and static sites to public links.",
   "owner": {
     "name": "sugarforever",
     "url": "https://github.com/sugarforever"
@@ -9,7 +9,7 @@
     {
       "name": "yourwebs",
       "source": "./",
-      "description": "Publish a self-contained HTML file and get a public link you can keep when the page changes."
+      "description": "Publish an HTML file or a small static site and get a public link you can keep when the page changes."
     }
   ]
 }
